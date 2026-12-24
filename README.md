@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/banner.svg" width="100%" alt="Saarthi. Which scholarships you may qualify for, and why.">
+
 # 🧭 Saarthi
 
 **A voice-first, privacy-preserving scholarship navigator for Indian students.**
